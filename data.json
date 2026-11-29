@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated": "2026-11-29T03:28:24.266609",
+  "updated": "2026-11-29T05:28:37.473117",
   "title": "Locked Down",
   "reps": [
     {
@@ -551,7 +551,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9.0,
-      "hours_worked": 1.5,
+      "hours_worked": 3.5,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -769,7 +769,7 @@
       0
     ],
     "total_shift_hours": 90.0,
-    "total_hours_worked": 1.5,
+    "total_hours_worked": 3.5,
     "specialists_count": 20,
     "specialists_with_ld": 0,
     "rate_worked": 0.0,
@@ -797,32 +797,32 @@
     "yesterday_same_time": 0,
     "last_week_same_time": 0,
     "last_week_total": 106,
-    "pace_time": "03:28"
+    "pace_time": "05:28"
   },
   "mtd_signed": {
     "by_intaker": {
+      "reny roca": 151,
+      "lina murillo marin": 134,
+      "randy roca ramirez": 144,
+      "jorge duvergel": 309,
+      "maria jose miranda rodriguez": 141,
+      "valentina libreros alvarez": 102,
+      "orlando plasencia": 229,
+      "naryeli silva": 129,
+      "rodriguez, nelson": 627,
       "cindy del carmen hern\u00e1ndez zapata": 247,
+      "delvin antonio velasquez castro": 100,
+      "juan jose ortega": 263,
+      "sebastian cubillos": 91,
+      "manuel penaranda": 290,
+      "diez, carolina": 2,
+      "ronnie andres martinez chavarria": 237,
       "daniel stiven valles mu\u00f1oz": 97,
       "david eduardo juarez": 126,
-      "delvin antonio velasquez castro": 100,
-      "diez, carolina": 2,
       "jasmine cuarezma": 258,
       "jesus ortega": 86,
-      "jorge duvergel": 309,
-      "juan jose ortega": 263,
       "katiria bonilla": 373,
-      "lina murillo marin": 134,
-      "luis vivas": 174,
-      "manuel penaranda": 290,
-      "maria jose miranda rodriguez": 141,
-      "naryeli silva": 129,
-      "orlando plasencia": 229,
-      "randy roca ramirez": 144,
-      "reny roca": 151,
-      "rodriguez, nelson": 627,
-      "ronnie andres martinez chavarria": 237,
-      "sebastian cubillos": 91,
-      "valentina libreros alvarez": 102
+      "luis vivas": 174
     },
     "total": 4310,
     "avg": 195.9
