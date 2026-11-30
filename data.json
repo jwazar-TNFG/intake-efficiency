@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated": "2026-11-30T05:33:14.860722",
+  "updated": "2026-11-30T07:33:41.316239",
   "title": "Locked Down",
   "reps": [
     {
@@ -797,32 +797,32 @@
     "yesterday_same_time": 0,
     "last_week_same_time": 0,
     "last_week_total": 246,
-    "pace_time": "05:33"
+    "pace_time": "07:33"
   },
   "mtd_signed": {
     "by_intaker": {
+      "reny roca": 153,
+      "lina murillo marin": 134,
+      "randy roca ramirez": 149,
+      "jorge duvergel": 314,
+      "maria jose miranda rodriguez": 141,
+      "valentina libreros alvarez": 108,
+      "orlando plasencia": 229,
+      "naryeli silva": 129,
       "cindy del carmen hern\u00e1ndez zapata": 253,
+      "rodriguez, nelson": 628,
+      "delvin antonio velasquez castro": 103,
+      "juan jose ortega": 272,
+      "sebastian cubillos": 97,
+      "manuel penaranda": 292,
+      "diez, carolina": 2,
+      "ronnie andres martinez chavarria": 242,
       "daniel stiven valles mu\u00f1oz": 99,
       "david eduardo juarez": 126,
-      "delvin antonio velasquez castro": 103,
-      "diez, carolina": 2,
       "jasmine cuarezma": 261,
       "jesus ortega": 86,
-      "jorge duvergel": 314,
-      "juan jose ortega": 272,
       "katiria bonilla": 373,
-      "lina murillo marin": 134,
-      "luis vivas": 188,
-      "manuel penaranda": 292,
-      "maria jose miranda rodriguez": 141,
-      "naryeli silva": 129,
-      "orlando plasencia": 229,
-      "randy roca ramirez": 149,
-      "reny roca": 153,
-      "rodriguez, nelson": 628,
-      "ronnie andres martinez chavarria": 242,
-      "sebastian cubillos": 97,
-      "valentina libreros alvarez": 108
+      "luis vivas": 188
     },
     "total": 4379,
     "avg": 199.0
