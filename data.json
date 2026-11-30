@@ -1,8 +1,44 @@
 {
   "date": "2026-11-30",
-  "updated": "2026-11-30T08:33:51.614207",
+  "updated": "2026-11-30T09:33:57.096224",
   "title": "Locked Down",
   "reps": [
+    {
+      "name": "Manny Penaranda",
+      "abbrev": "M. Penaranda",
+      "ld": 1,
+      "still_ld": 1,
+      "came_in": 0,
+      "dropped": 0,
+      "hours": 10,
+      "hours_worked": 1.6,
+      "rate": 0.1,
+      "rate_worked": 0.64,
+      "hourly": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "start_hour": 8,
+      "end_hour": 18,
+      "is_off": false,
+      "email": "mpenaranda@thenofaultgroup.com",
+      "mtd_signed": 0
+    },
     {
       "name": "Nelson Rodriguez",
       "abbrev": "N. Rodriguez",
@@ -11,9 +47,9 @@
       "came_in": 1,
       "dropped": 0,
       "hours": 15,
-      "hours_worked": 0.6,
+      "hours_worked": 1.6,
       "rate": 0.07,
-      "rate_worked": 1.79,
+      "rate_worked": 0.64,
       "hourly": [
         1,
         0,
@@ -119,9 +155,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 0,
+      "hours_worked": 0.6,
       "rate": 0.0,
-      "rate_worked": 0,
+      "rate_worked": 0.0,
       "hourly": [
         0,
         0,
@@ -191,7 +227,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 10,
-      "hours_worked": 0.6,
+      "hours_worked": 1.6,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -263,7 +299,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 10,
-      "hours_worked": 0.6,
+      "hours_worked": 1.6,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -335,7 +371,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 0.6,
+      "hours_worked": 1.6,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -371,7 +407,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 10,
-      "hours_worked": 0.6,
+      "hours_worked": 1.6,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -400,42 +436,6 @@
       "mtd_signed": 0
     },
     {
-      "name": "Manny Penaranda",
-      "abbrev": "M. Penaranda",
-      "ld": 0,
-      "still_ld": 0,
-      "came_in": 0,
-      "dropped": 0,
-      "hours": 10,
-      "hours_worked": 0.6,
-      "rate": 0.0,
-      "rate_worked": 0.0,
-      "hourly": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "start_hour": 8,
-      "end_hour": 18,
-      "is_off": false,
-      "email": "mpenaranda@thenofaultgroup.com",
-      "mtd_signed": 0
-    },
-    {
       "name": "Maria Jose Miranda",
       "abbrev": "M. Miranda",
       "ld": 0,
@@ -443,7 +443,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 10,
-      "hours_worked": 0.6,
+      "hours_worked": 1.6,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -479,7 +479,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 10,
-      "hours_worked": 0.6,
+      "hours_worked": 1.6,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -551,7 +551,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 0.6,
+      "hours_worked": 1.6,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -623,9 +623,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 0,
+      "hours_worked": 0.6,
       "rate": 0.0,
-      "rate_worked": 0,
+      "rate_worked": 0.0,
       "hourly": [
         0,
         0,
@@ -726,8 +726,8 @@
   ],
   "shifts_configured": true,
   "department": {
-    "total_ld": 1,
-    "total_still_ld": 0,
+    "total_ld": 2,
+    "total_still_ld": 1,
     "total_came_in": 1,
     "total_dropped": 0,
     "hourly_came_in": [
@@ -769,14 +769,14 @@
       0
     ],
     "total_shift_hours": 187,
-    "total_hours_worked": 5.4,
+    "total_hours_worked": 15.6,
     "specialists_count": 20,
-    "specialists_with_ld": 1,
-    "rate_worked": 0.19,
+    "specialists_with_ld": 2,
+    "rate_worked": 0.13,
     "rate_shift": 0.01,
     "hourly_totals": [
       1,
-      0,
+      1,
       0,
       0,
       0,
@@ -794,10 +794,10 @@
       0
     ],
     "yesterday_ld": 100,
-    "yesterday_same_time": 0,
-    "last_week_same_time": 1,
+    "yesterday_same_time": 6,
+    "last_week_same_time": 5,
     "last_week_total": 246,
-    "pace_time": "08:33"
+    "pace_time": "09:33"
   },
   "mtd_signed": {
     "by_intaker": {
