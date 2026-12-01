@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated": "2026-11-30T23:15:06.850424",
+  "updated": "2026-11-30T23:37:27.948060",
   "title": "Locked Down",
   "reps": [
     {
@@ -655,8 +655,8 @@
       "name": "Reny Roca",
       "abbrev": "R. Roca",
       "ld": 4,
-      "still_ld": 2,
-      "came_in": 2,
+      "still_ld": 1,
+      "came_in": 3,
       "dropped": 0,
       "hours": 9.0,
       "hours_worked": 9.0,
@@ -727,8 +727,8 @@
   "shifts_configured": true,
   "department": {
     "total_ld": 275,
-    "total_still_ld": 75,
-    "total_came_in": 195,
+    "total_still_ld": 74,
+    "total_came_in": 196,
     "total_dropped": 5,
     "hourly_came_in": [
       1,
@@ -746,7 +746,7 @@
       7,
       5,
       9,
-      4,
+      5,
       2
     ],
     "hourly_dropped": [
@@ -797,7 +797,7 @@
     "yesterday_same_time": 100,
     "last_week_same_time": 246,
     "last_week_total": 246,
-    "pace_time": "23:15"
+    "pace_time": "23:37"
   },
   "mtd_signed": {
     "by_intaker": {
@@ -808,23 +808,23 @@
       "diez, carolina": 2,
       "jasmine cuarezma": 280,
       "jesus ortega": 91,
-      "jorge duvergel": 337,
-      "juan jose ortega": 287,
+      "jorge duvergel": 338,
+      "juan jose ortega": 289,
       "katiria bonilla": 394,
       "lina murillo marin": 154,
       "luis vivas": 206,
       "manuel penaranda": 316,
       "maria jose miranda rodriguez": 152,
       "naryeli silva": 141,
-      "orlando plasencia": 244,
+      "orlando plasencia": 245,
       "randy roca ramirez": 170,
       "reny roca": 164,
       "rodriguez, nelson": 654,
       "ronnie andres martinez chavarria": 272,
       "sebastian cubillos": 103,
-      "valentina libreros alvarez": 115
+      "valentina libreros alvarez": 117
     },
-    "total": 4725,
-    "avg": 214.8
+    "total": 4731,
+    "avg": 215.0
   }
 }
