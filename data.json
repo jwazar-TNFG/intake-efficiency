@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated": "2026-12-05T00:29:53.544622",
+  "updated": "2026-12-05T02:30:06.057928",
   "title": "Locked Down",
   "reps": [
     {
@@ -938,17 +938,17 @@
       0
     ],
     "yesterday_ld": 187,
-    "yesterday_same_time": 0,
+    "yesterday_same_time": 1,
     "last_week_same_time": 0,
     "last_week_total": 109,
-    "pace_time": "00:29"
+    "pace_time": "02:30"
   },
   "mtd_signed": {
     "by_intaker": {
       "cindy del carmen hern\u00e1ndez zapata": 33,
       "daniel stiven valles mu\u00f1oz": 15,
       "david eduardo juarez": 11,
-      "delvin antonio velasquez castro": 13,
+      "delvin antonio velasquez castro": 14,
       "jasmine cuarezma": 34,
       "jesus ortega": 11,
       "jorge duvergel": 53,
@@ -967,7 +967,7 @@
       "sebastian cubillos": 4,
       "valentina libreros alvarez": 18
     },
-    "total": 615,
+    "total": 616,
     "avg": 29.3
   }
 }
