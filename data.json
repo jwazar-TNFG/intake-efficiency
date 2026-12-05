@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated": "2026-12-04T22:15:13.263729",
+  "updated": "2026-12-04T23:15:05.702913",
   "title": "Locked Down",
   "reps": [
     {
@@ -11,9 +11,9 @@
       "came_in": 26,
       "dropped": 0,
       "hours": 15.0,
-      "hours_worked": 14.2,
+      "hours_worked": 15.0,
       "rate": 2.0,
-      "rate_worked": 2.11,
+      "rate_worked": 2.0,
       "hourly": [
         0,
         0,
@@ -83,9 +83,9 @@
       "came_in": 14,
       "dropped": 0,
       "hours": 9.0,
-      "hours_worked": 8.2,
+      "hours_worked": 9.0,
       "rate": 1.67,
-      "rate_worked": 1.82,
+      "rate_worked": 1.67,
       "hourly": [
         0,
         0,
@@ -330,14 +330,14 @@
     {
       "name": "Maria Jose Miranda",
       "abbrev": "M. Miranda",
-      "ld": 10,
-      "still_ld": 4,
-      "came_in": 6,
+      "ld": 12,
+      "still_ld": 3,
+      "came_in": 9,
       "dropped": 0,
       "hours": 10.0,
       "hours_worked": 10.0,
-      "rate": 1.0,
-      "rate_worked": 1.0,
+      "rate": 1.2,
+      "rate_worked": 1.2,
       "hourly": [
         0,
         1,
@@ -353,7 +353,7 @@
         0,
         0,
         1,
-        0,
+        2,
         0,
         0
       ],
@@ -364,6 +364,42 @@
       "mtd_signed": 0
     },
     {
+      "name": "Daniel Vallez",
+      "abbrev": "D. Vallez",
+      "ld": 7,
+      "still_ld": 4,
+      "came_in": 3,
+      "dropped": 0,
+      "hours": 9.0,
+      "hours_worked": 9.0,
+      "rate": 0.78,
+      "rate_worked": 0.78,
+      "hourly": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "start_hour": 14,
+      "end_hour": 23,
+      "is_off": false,
+      "email": "dvalles@thenofaultgroup.com",
+      "mtd_signed": 0
+    },
+    {
       "name": "Valentina Liberos",
       "abbrev": "V. Liberos",
       "ld": 5,
@@ -371,9 +407,9 @@
       "came_in": 3,
       "dropped": 0,
       "hours": 9.0,
-      "hours_worked": 8.2,
+      "hours_worked": 9.0,
       "rate": 0.56,
-      "rate_worked": 0.61,
+      "rate_worked": 0.56,
       "hourly": [
         0,
         0,
@@ -397,42 +433,6 @@
       "end_hour": 23,
       "is_off": false,
       "email": "vlibreros@thenofaultgroup.com",
-      "mtd_signed": 0
-    },
-    {
-      "name": "Daniel Vallez",
-      "abbrev": "D. Vallez",
-      "ld": 4,
-      "still_ld": 3,
-      "came_in": 1,
-      "dropped": 0,
-      "hours": 9.0,
-      "hours_worked": 8.2,
-      "rate": 0.44,
-      "rate_worked": 0.48,
-      "hourly": [
-        0,
-        0,
-        0,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        1,
-        1,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "start_hour": 14,
-      "end_hour": 23,
-      "is_off": false,
-      "email": "dvalles@thenofaultgroup.com",
       "mtd_signed": 0
     },
     {
@@ -587,7 +587,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9.0,
-      "hours_worked": 8.2,
+      "hours_worked": 9.0,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -731,7 +731,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9.0,
-      "hours_worked": 8.2,
+      "hours_worked": 9.0,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -870,9 +870,9 @@
   ],
   "shifts_configured": true,
   "department": {
-    "total_ld": 182,
+    "total_ld": 187,
     "total_still_ld": 76,
-    "total_came_in": 105,
+    "total_came_in": 110,
     "total_dropped": 1,
     "hourly_came_in": [
       0,
@@ -888,9 +888,9 @@
       3,
       9,
       7,
+      8,
       7,
-      5,
-      0,
+      2,
       0
     ],
     "hourly_dropped": [
@@ -913,11 +913,11 @@
       0
     ],
     "total_shift_hours": 196.0,
-    "total_hours_worked": 191.2,
+    "total_hours_worked": 196.0,
     "specialists_count": 24,
     "specialists_with_ld": 16,
     "rate_worked": 0.95,
-    "rate_shift": 0.93,
+    "rate_shift": 0.95,
     "hourly_totals": [
       0,
       1,
@@ -933,15 +933,15 @@
       14,
       12,
       23,
-      7,
-      0,
+      9,
+      3,
       1
     ],
     "yesterday_ld": 180,
-    "yesterday_same_time": 178,
-    "last_week_same_time": 173,
+    "yesterday_same_time": 180,
+    "last_week_same_time": 176,
     "last_week_total": 176,
-    "pace_time": "22:15"
+    "pace_time": "23:15"
   },
   "mtd_signed": {
     "by_intaker": {
@@ -962,12 +962,12 @@
       "orlando plasencia": 26,
       "randy roca ramirez": 11,
       "reny roca": 19,
-      "rodriguez, nelson": 110,
+      "rodriguez, nelson": 115,
       "ronnie andres martinez chavarria": 38,
       "sebastian cubillos": 4,
       "valentina libreros alvarez": 18
     },
-    "total": 605,
-    "avg": 28.8
+    "total": 610,
+    "avg": 29.0
   }
 }
