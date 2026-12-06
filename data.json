@@ -1,26 +1,26 @@
 {
   "date": "2026-12-06",
-  "updated": "2026-12-06T12:15:04.308179",
+  "updated": "2026-12-06T12:38:12.502104",
   "title": "Locked Down",
   "reps": [
     {
       "name": "Daniel Vallez",
       "abbrev": "D. Vallez",
-      "ld": 2,
-      "still_ld": 2,
+      "ld": 4,
+      "still_ld": 4,
       "came_in": 0,
       "dropped": 0,
       "hours": 9.0,
-      "hours_worked": 3.2,
-      "rate": 0.22,
-      "rate_worked": 0.62,
+      "hours_worked": 3.6,
+      "rate": 0.44,
+      "rate_worked": 1.1,
       "hourly": [
         0,
         0,
         0,
         1,
         1,
-        0,
+        2,
         0,
         0,
         0,
@@ -42,21 +42,21 @@
     {
       "name": "Delvin Castro",
       "abbrev": "D. Castro",
-      "ld": 1,
-      "still_ld": 1,
+      "ld": 2,
+      "still_ld": 2,
       "came_in": 0,
       "dropped": 0,
       "hours": 9.0,
-      "hours_worked": 3.2,
-      "rate": 0.11,
-      "rate_worked": 0.31,
+      "hours_worked": 3.6,
+      "rate": 0.22,
+      "rate_worked": 0.55,
       "hourly": [
         0,
         0,
         0,
         0,
         1,
-        0,
+        1,
         0,
         0,
         0,
@@ -803,7 +803,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9.0,
-      "hours_worked": 0.2,
+      "hours_worked": 0.6,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -870,8 +870,8 @@
   ],
   "shifts_configured": true,
   "department": {
-    "total_ld": 9,
-    "total_still_ld": 8,
+    "total_ld": 12,
+    "total_still_ld": 11,
     "total_came_in": 1,
     "total_dropped": 0,
     "hourly_came_in": [
@@ -913,18 +913,18 @@
       0
     ],
     "total_shift_hours": 63.0,
-    "total_hours_worked": 15.6,
+    "total_hours_worked": 16.8,
     "specialists_count": 24,
     "specialists_with_ld": 4,
-    "rate_worked": 0.58,
-    "rate_shift": 0.14,
+    "rate_worked": 0.71,
+    "rate_shift": 0.19,
     "hourly_totals": [
       0,
       1,
       0,
       2,
       5,
-      0,
+      3,
       0,
       0,
       0,
@@ -938,15 +938,15 @@
       0
     ],
     "yesterday_ld": 118,
-    "yesterday_same_time": 18,
+    "yesterday_same_time": 19,
     "last_week_same_time": 15,
     "last_week_total": 100,
-    "pace_time": "12:15"
+    "pace_time": "12:38"
   },
   "mtd_signed": {
     "by_intaker": {
       "cindy del carmen hern\u00e1ndez zapata": 37,
-      "daniel stiven valles mu\u00f1oz": 18,
+      "daniel stiven valles mu\u00f1oz": 19,
       "david eduardo juarez": 11,
       "delvin antonio velasquez castro": 14,
       "jasmine cuarezma": 34,
@@ -967,7 +967,7 @@
       "sebastian cubillos": 6,
       "valentina libreros alvarez": 23
     },
-    "total": 706,
-    "avg": 33.6
+    "total": 707,
+    "avg": 33.7
   }
 }
