@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated": "2026-12-07T04:42:28.842047",
+  "updated": "2026-12-07T06:42:50.195768",
   "title": "Locked Down",
   "reps": [
     {
@@ -941,7 +941,7 @@
     "yesterday_same_time": 1,
     "last_week_same_time": 0,
     "last_week_total": 281,
-    "pace_time": "04:42"
+    "pace_time": "06:42"
   },
   "mtd_signed": {
     "by_intaker": {
@@ -952,7 +952,7 @@
       "jasmine cuarezma": 35,
       "jesus ortega": 16,
       "jorge duvergel": 54,
-      "juan jose ortega": 44,
+      "juan jose ortega": 45,
       "katiria bonilla": 54,
       "lina murillo marin": 17,
       "luis vivas": 29,
@@ -960,14 +960,14 @@
       "maria jose miranda rodriguez": 32,
       "naryeli silva": 24,
       "orlando plasencia": 28,
-      "randy roca ramirez": 23,
+      "randy roca ramirez": 24,
       "reny roca": 26,
       "rodriguez, nelson": 143,
       "ronnie andres martinez chavarria": 43,
       "sebastian cubillos": 7,
       "valentina libreros alvarez": 28
     },
-    "total": 769,
-    "avg": 36.6
+    "total": 771,
+    "avg": 36.7
   }
 }
