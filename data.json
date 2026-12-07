@@ -1,19 +1,19 @@
 {
   "date": "2026-12-06",
-  "updated": "2026-12-06T23:15:08.448207",
+  "updated": "2026-12-06T23:41:42.129166",
   "title": "Locked Down",
   "reps": [
     {
       "name": "Juan Ortega",
       "abbrev": "Juan Ortega",
-      "ld": 12,
-      "still_ld": 5,
+      "ld": 14,
+      "still_ld": 7,
       "came_in": 7,
       "dropped": 0,
       "hours": 9.0,
       "hours_worked": 9.0,
-      "rate": 1.33,
-      "rate_worked": 1.33,
+      "rate": 1.56,
+      "rate_worked": 1.56,
       "hourly": [
         0,
         0,
@@ -31,7 +31,7 @@
         3,
         1,
         0,
-        0
+        2
       ],
       "start_hour": 14,
       "end_hour": 23,
@@ -870,8 +870,8 @@
   ],
   "shifts_configured": true,
   "department": {
-    "total_ld": 88,
-    "total_still_ld": 34,
+    "total_ld": 90,
+    "total_still_ld": 36,
     "total_came_in": 52,
     "total_dropped": 0,
     "hourly_came_in": [
@@ -916,8 +916,8 @@
     "total_hours_worked": 63.0,
     "specialists_count": 24,
     "specialists_with_ld": 9,
-    "rate_worked": 1.4,
-    "rate_shift": 1.4,
+    "rate_worked": 1.43,
+    "rate_shift": 1.43,
     "hourly_totals": [
       0,
       1,
@@ -935,13 +935,13 @@
       3,
       3,
       9,
-      1
+      3
     ],
     "yesterday_ld": 118,
     "yesterday_same_time": 118,
     "last_week_same_time": 100,
     "last_week_total": 100,
-    "pace_time": "23:15"
+    "pace_time": "23:41"
   },
   "mtd_signed": {
     "by_intaker": {
@@ -960,14 +960,14 @@
       "maria jose miranda rodriguez": 32,
       "naryeli silva": 24,
       "orlando plasencia": 27,
-      "randy roca ramirez": 22,
+      "randy roca ramirez": 23,
       "reny roca": 26,
-      "rodriguez, nelson": 139,
+      "rodriguez, nelson": 141,
       "ronnie andres martinez chavarria": 43,
       "sebastian cubillos": 7,
       "valentina libreros alvarez": 28
     },
-    "total": 763,
-    "avg": 36.3
+    "total": 766,
+    "avg": 36.5
   }
 }
