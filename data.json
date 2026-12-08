@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated": "2026-12-08T05:49:58.440205",
+  "updated": "2026-12-08T07:50:44.881099",
   "title": "Locked Down",
   "reps": [
     {
@@ -37,6 +37,42 @@
       "end_hour": 18,
       "is_off": false,
       "email": "jduvergel@thenofaultgroup.com",
+      "mtd_signed": 0
+    },
+    {
+      "name": "Nelson Rodriguez",
+      "abbrev": "N. Rodriguez",
+      "ld": 1,
+      "still_ld": 1,
+      "came_in": 0,
+      "dropped": 0,
+      "hours": 15,
+      "hours_worked": 0,
+      "rate": 0.07,
+      "rate_worked": 0,
+      "hourly": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "start_hour": 8,
+      "end_hour": 23,
+      "is_off": false,
+      "email": "nelsonr@thenofaultgroup.com",
       "mtd_signed": 0
     },
     {
@@ -544,42 +580,6 @@
       "mtd_signed": 0
     },
     {
-      "name": "Nelson Rodriguez",
-      "abbrev": "N. Rodriguez",
-      "ld": 0,
-      "still_ld": 0,
-      "came_in": 0,
-      "dropped": 0,
-      "hours": 15,
-      "hours_worked": 0,
-      "rate": 0.0,
-      "rate_worked": 0,
-      "hourly": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "start_hour": 8,
-      "end_hour": 23,
-      "is_off": false,
-      "email": "nelsonr@thenofaultgroup.com",
-      "mtd_signed": 0
-    },
-    {
       "name": "Orlando Plasencia",
       "abbrev": "O. Plasencia",
       "ld": 0,
@@ -870,8 +870,8 @@
   ],
   "shifts_configured": true,
   "department": {
-    "total_ld": 3,
-    "total_still_ld": 1,
+    "total_ld": 4,
+    "total_still_ld": 2,
     "total_came_in": 2,
     "total_dropped": 0,
     "hourly_came_in": [
@@ -915,11 +915,11 @@
     "total_shift_hours": 219,
     "total_hours_worked": 0,
     "specialists_count": 24,
-    "specialists_with_ld": 1,
+    "specialists_with_ld": 2,
     "rate_worked": 0,
-    "rate_shift": 0.01,
+    "rate_shift": 0.02,
     "hourly_totals": [
-      0,
+      1,
       0,
       0,
       0,
@@ -941,7 +941,7 @@
     "yesterday_same_time": 1,
     "last_week_same_time": 0,
     "last_week_total": 177,
-    "pace_time": "05:49"
+    "pace_time": "07:50"
   },
   "mtd_signed": {
     "by_intaker": {
