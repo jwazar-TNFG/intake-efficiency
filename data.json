@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated": "2026-12-08T07:50:44.881099",
+  "updated": "2026-12-08T08:15:22.429182",
   "title": "Locked Down",
   "reps": [
     {
@@ -11,9 +11,9 @@
       "came_in": 2,
       "dropped": 0,
       "hours": 10,
-      "hours_worked": 0,
+      "hours_worked": 0.2,
       "rate": 0.3,
-      "rate_worked": 0,
+      "rate_worked": 12.0,
       "hourly": [
         0,
         0,
@@ -43,13 +43,13 @@
       "name": "Nelson Rodriguez",
       "abbrev": "N. Rodriguez",
       "ld": 1,
-      "still_ld": 1,
-      "came_in": 0,
+      "still_ld": 0,
+      "came_in": 1,
       "dropped": 0,
       "hours": 15,
-      "hours_worked": 0,
+      "hours_worked": 0.2,
       "rate": 0.07,
-      "rate_worked": 0,
+      "rate_worked": 4.0,
       "hourly": [
         1,
         0,
@@ -263,9 +263,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 10,
-      "hours_worked": 0,
+      "hours_worked": 0.2,
       "rate": 0.0,
-      "rate_worked": 0,
+      "rate_worked": 0.0,
       "hourly": [
         0,
         0,
@@ -407,9 +407,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 0,
+      "hours_worked": 0.2,
       "rate": 0.0,
-      "rate_worked": 0,
+      "rate_worked": 0.0,
       "hourly": [
         0,
         0,
@@ -443,9 +443,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 10,
-      "hours_worked": 0,
+      "hours_worked": 0.2,
       "rate": 0.0,
-      "rate_worked": 0,
+      "rate_worked": 0.0,
       "hourly": [
         0,
         0,
@@ -479,9 +479,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 10,
-      "hours_worked": 0,
+      "hours_worked": 0.2,
       "rate": 0.0,
-      "rate_worked": 0,
+      "rate_worked": 0.0,
       "hourly": [
         0,
         0,
@@ -515,9 +515,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 10,
-      "hours_worked": 0,
+      "hours_worked": 0.2,
       "rate": 0.0,
-      "rate_worked": 0,
+      "rate_worked": 0.0,
       "hourly": [
         0,
         0,
@@ -551,9 +551,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 10,
-      "hours_worked": 0,
+      "hours_worked": 0.2,
       "rate": 0.0,
-      "rate_worked": 0,
+      "rate_worked": 0.0,
       "hourly": [
         0,
         0,
@@ -659,9 +659,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 0,
+      "hours_worked": 0.2,
       "rate": 0.0,
-      "rate_worked": 0,
+      "rate_worked": 0.0,
       "hourly": [
         0,
         0,
@@ -871,11 +871,11 @@
   "shifts_configured": true,
   "department": {
     "total_ld": 4,
-    "total_still_ld": 2,
-    "total_came_in": 2,
+    "total_still_ld": 1,
+    "total_came_in": 3,
     "total_dropped": 0,
     "hourly_came_in": [
-      0,
+      1,
       0,
       0,
       0,
@@ -913,10 +913,10 @@
       0
     ],
     "total_shift_hours": 219,
-    "total_hours_worked": 0,
+    "total_hours_worked": 1.8,
     "specialists_count": 24,
     "specialists_with_ld": 2,
-    "rate_worked": 0,
+    "rate_worked": 2.22,
     "rate_shift": 0.02,
     "hourly_totals": [
       1,
@@ -938,10 +938,10 @@
       0
     ],
     "yesterday_ld": 266,
-    "yesterday_same_time": 1,
+    "yesterday_same_time": 2,
     "last_week_same_time": 0,
     "last_week_total": 177,
-    "pace_time": "07:50"
+    "pace_time": "08:15"
   },
   "mtd_signed": {
     "by_intaker": {
