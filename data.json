@@ -1,8 +1,44 @@
 {
   "date": "2026-12-08",
-  "updated": "2026-12-08T23:15:07.935570",
+  "updated": "2026-12-08T23:53:48.756030",
   "title": "Locked Down",
   "reps": [
+    {
+      "name": "Nelson Rodriguez",
+      "abbrev": "N. Rodriguez",
+      "ld": 36,
+      "still_ld": 4,
+      "came_in": 32,
+      "dropped": 0,
+      "hours": 15.0,
+      "hours_worked": 15.0,
+      "rate": 2.4,
+      "rate_worked": 2.4,
+      "hourly": [
+        1,
+        0,
+        1,
+        1,
+        2,
+        2,
+        1,
+        6,
+        3,
+        2,
+        1,
+        4,
+        0,
+        2,
+        1,
+        4,
+        5
+      ],
+      "start_hour": 8,
+      "end_hour": 23,
+      "is_off": false,
+      "email": "nelsonr@thenofaultgroup.com",
+      "mtd_signed": 0
+    },
     {
       "name": "Jesus Ortega",
       "abbrev": "Jesus Ortega",
@@ -73,42 +109,6 @@
       "end_hour": 18,
       "is_off": false,
       "email": "mpenaranda@thenofaultgroup.com",
-      "mtd_signed": 0
-    },
-    {
-      "name": "Nelson Rodriguez",
-      "abbrev": "N. Rodriguez",
-      "ld": 31,
-      "still_ld": 4,
-      "came_in": 27,
-      "dropped": 0,
-      "hours": 15.0,
-      "hours_worked": 15.0,
-      "rate": 2.07,
-      "rate_worked": 2.07,
-      "hourly": [
-        1,
-        0,
-        1,
-        1,
-        2,
-        2,
-        1,
-        6,
-        3,
-        2,
-        1,
-        4,
-        0,
-        2,
-        1,
-        4,
-        0
-      ],
-      "start_hour": 8,
-      "end_hour": 23,
-      "is_off": false,
-      "email": "nelsonr@thenofaultgroup.com",
       "mtd_signed": 0
     },
     {
@@ -220,6 +220,42 @@
       "mtd_signed": 0
     },
     {
+      "name": "Cindy Hernandez",
+      "abbrev": "C. Hernandez",
+      "ld": 12,
+      "still_ld": 8,
+      "came_in": 4,
+      "dropped": 0,
+      "hours": 9.0,
+      "hours_worked": 9.0,
+      "rate": 1.33,
+      "rate_worked": 1.33,
+      "hourly": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        1,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        2,
+        0,
+        2,
+        0
+      ],
+      "start_hour": 12,
+      "end_hour": 21,
+      "is_off": false,
+      "email": "chernandez@thenofaultgroup.com",
+      "mtd_signed": 0
+    },
+    {
       "name": "Lina Murillo",
       "abbrev": "L. Murillo",
       "ld": 12,
@@ -325,42 +361,6 @@
       "end_hour": 17,
       "is_off": false,
       "email": "rroca@thenofaultgroup.com",
-      "mtd_signed": 0
-    },
-    {
-      "name": "Cindy Hernandez",
-      "abbrev": "C. Hernandez",
-      "ld": 10,
-      "still_ld": 6,
-      "came_in": 4,
-      "dropped": 0,
-      "hours": 9.0,
-      "hours_worked": 9.0,
-      "rate": 1.11,
-      "rate_worked": 1.11,
-      "hourly": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        4,
-        1,
-        0,
-        0,
-        0,
-        2,
-        1,
-        0,
-        2,
-        0,
-        0,
-        0
-      ],
-      "start_hour": 12,
-      "end_hour": 21,
-      "is_off": false,
-      "email": "chernandez@thenofaultgroup.com",
       "mtd_signed": 0
     },
     {
@@ -583,8 +583,8 @@
       "name": "Sebastian Cubillos",
       "abbrev": "S. Cubillos",
       "ld": 4,
-      "still_ld": 2,
-      "came_in": 2,
+      "still_ld": 0,
+      "came_in": 4,
       "dropped": 0,
       "hours": 9.0,
       "hours_worked": 9.0,
@@ -870,9 +870,9 @@
   ],
   "shifts_configured": true,
   "department": {
-    "total_ld": 214,
+    "total_ld": 221,
     "total_still_ld": 90,
-    "total_came_in": 122,
+    "total_came_in": 129,
     "total_dropped": 2,
     "hourly_came_in": [
       1,
@@ -890,8 +890,8 @@
       6,
       7,
       4,
-      4,
-      0
+      6,
+      5
     ],
     "hourly_dropped": [
       0,
@@ -916,8 +916,8 @@
     "total_hours_worked": 201.0,
     "specialists_count": 24,
     "specialists_with_ld": 18,
-    "rate_worked": 1.06,
-    "rate_shift": 1.06,
+    "rate_worked": 1.1,
+    "rate_shift": 1.1,
     "hourly_totals": [
       1,
       4,
@@ -934,14 +934,14 @@
       10,
       15,
       12,
-      17,
-      1
+      19,
+      6
     ],
     "yesterday_ld": 265,
     "yesterday_same_time": 264,
-    "last_week_same_time": 177,
+    "last_week_same_time": 178,
     "last_week_total": 178,
-    "pace_time": "23:15"
+    "pace_time": "23:53"
   },
   "mtd_signed": {
     "by_intaker": {
@@ -955,8 +955,8 @@
       "juan jose ortega": 75,
       "katiria bonilla": 110,
       "lina murillo marin": 30,
-      "luis vivas": 47,
-      "manuel penaranda": 117,
+      "luis vivas": 49,
+      "manuel penaranda": 118,
       "maria jose miranda rodriguez": 49,
       "naryeli silva": 38,
       "orlando plasencia": 37,
@@ -967,7 +967,7 @@
       "sebastian cubillos": 16,
       "valentina libreros alvarez": 34
     },
-    "total": 1227,
-    "avg": 58.4
+    "total": 1230,
+    "avg": 58.6
   }
 }
