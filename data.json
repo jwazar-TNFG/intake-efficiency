@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated": "2026-12-09T10:15:05.559785",
+  "updated": "2026-12-09T11:15:14.852466",
   "title": "Locked Down",
   "reps": [
     {
@@ -11,9 +11,9 @@
       "came_in": 2,
       "dropped": 0,
       "hours": 15,
-      "hours_worked": 2.2,
+      "hours_worked": 3.2,
       "rate": 0.27,
-      "rate_worked": 1.78,
+      "rate_worked": 1.23,
       "hourly": [
         0,
         2,
@@ -47,9 +47,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 1.2,
+      "hours_worked": 2.2,
       "rate": 0.22,
-      "rate_worked": 1.6,
+      "rate_worked": 0.89,
       "hourly": [
         0,
         2,
@@ -83,9 +83,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 10,
-      "hours_worked": 2.2,
+      "hours_worked": 3.2,
       "rate": 0.2,
-      "rate_worked": 0.89,
+      "rate_worked": 0.62,
       "hourly": [
         0,
         0,
@@ -155,9 +155,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 10,
-      "hours_worked": 2.2,
+      "hours_worked": 3.2,
       "rate": 0.1,
-      "rate_worked": 0.44,
+      "rate_worked": 0.31,
       "hourly": [
         0,
         0,
@@ -263,7 +263,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 1.2,
+      "hours_worked": 2.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -335,7 +335,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 8,
-      "hours_worked": 1.2,
+      "hours_worked": 2.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -371,7 +371,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 10,
-      "hours_worked": 2.2,
+      "hours_worked": 3.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -407,7 +407,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 8,
-      "hours_worked": 1.2,
+      "hours_worked": 2.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -479,7 +479,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 10,
-      "hours_worked": 2.2,
+      "hours_worked": 3.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -515,7 +515,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 2.2,
+      "hours_worked": 3.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -551,7 +551,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 10,
-      "hours_worked": 2.2,
+      "hours_worked": 3.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -587,7 +587,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 10,
-      "hours_worked": 2.2,
+      "hours_worked": 3.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -623,7 +623,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 0.2,
+      "hours_worked": 1.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -659,7 +659,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 8,
-      "hours_worked": 1.2,
+      "hours_worked": 2.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -695,7 +695,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 2.2,
+      "hours_worked": 3.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -839,7 +839,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 8,
-      "hours_worked": 1.2,
+      "hours_worked": 2.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -913,10 +913,10 @@
       0
     ],
     "total_shift_hours": 219,
-    "total_hours_worked": 27.2,
+    "total_hours_worked": 43.2,
     "specialists_count": 24,
     "specialists_with_ld": 5,
-    "rate_worked": 0.37,
+    "rate_worked": 0.23,
     "rate_shift": 0.05,
     "hourly_totals": [
       0,
@@ -938,10 +938,10 @@
       0
     ],
     "yesterday_ld": 221,
-    "yesterday_same_time": 15,
-    "last_week_same_time": 8,
+    "yesterday_same_time": 24,
+    "last_week_same_time": 15,
     "last_week_total": 169,
-    "pace_time": "10:15"
+    "pace_time": "11:15"
   },
   "mtd_signed": {
     "by_intaker": {
@@ -951,10 +951,10 @@
       "delvin antonio velasquez castro": 25,
       "jasmine cuarezma": 61,
       "jesus ortega": 28,
-      "jorge duvergel": 89,
+      "jorge duvergel": 92,
       "juan jose ortega": 75,
       "katiria bonilla": 110,
-      "lina murillo marin": 30,
+      "lina murillo marin": 31,
       "luis vivas": 49,
       "manuel penaranda": 118,
       "maria jose miranda rodriguez": 49,
@@ -962,12 +962,12 @@
       "orlando plasencia": 37,
       "randy roca ramirez": 49,
       "reny roca": 53,
-      "rodriguez, nelson": 218,
+      "rodriguez, nelson": 220,
       "ronnie andres martinez chavarria": 64,
       "sebastian cubillos": 19,
       "valentina libreros alvarez": 34
     },
-    "total": 1246,
-    "avg": 59.3
+    "total": 1252,
+    "avg": 59.6
   }
 }
