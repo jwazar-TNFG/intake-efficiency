@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated": "2026-12-10T18:02:31.984658",
+  "updated": "2026-12-10T18:15:16.899972",
   "title": "Locked Down",
   "reps": [
     {
@@ -11,9 +11,9 @@
       "came_in": 4,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 8.0,
+      "hours_worked": 8.2,
       "rate": 2.11,
-      "rate_worked": 2.36,
+      "rate_worked": 2.3,
       "hourly": [
         0,
         0,
@@ -119,9 +119,9 @@
       "came_in": 15,
       "dropped": 0,
       "hours": 15,
-      "hours_worked": 10.0,
+      "hours_worked": 10.2,
       "rate": 1.27,
-      "rate_worked": 1.89,
+      "rate_worked": 1.85,
       "hourly": [
         0,
         0,
@@ -299,9 +299,9 @@
       "came_in": 5,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 6.0,
+      "hours_worked": 6.2,
       "rate": 1.0,
-      "rate_worked": 1.49,
+      "rate_worked": 1.44,
       "hourly": [
         0,
         0,
@@ -407,9 +407,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 4.0,
+      "hours_worked": 4.2,
       "rate": 0.44,
-      "rate_worked": 0.99,
+      "rate_worked": 0.94,
       "hourly": [
         0,
         0,
@@ -479,9 +479,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 4.0,
+      "hours_worked": 4.2,
       "rate": 0.11,
-      "rate_worked": 0.25,
+      "rate_worked": 0.24,
       "hourly": [
         0,
         0,
@@ -515,9 +515,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 6.0,
+      "hours_worked": 6.2,
       "rate": 0.11,
-      "rate_worked": 0.17,
+      "rate_worked": 0.16,
       "hourly": [
         0,
         0,
@@ -623,7 +623,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 4,
-      "hours_worked": 0.0,
+      "hours_worked": 0.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -659,7 +659,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 4.0,
+      "hours_worked": 4.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -767,7 +767,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 4.0,
+      "hours_worked": 4.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -803,7 +803,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 4.0,
+      "hours_worked": 4.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -913,10 +913,10 @@
       0
     ],
     "total_shift_hours": 219,
-    "total_hours_worked": 178.0,
+    "total_hours_worked": 180.0,
     "specialists_count": 24,
     "specialists_with_ld": 15,
-    "rate_worked": 0.78,
+    "rate_worked": 0.77,
     "rate_shift": 0.63,
     "hourly_totals": [
       1,
@@ -938,10 +938,10 @@
       0
     ],
     "yesterday_ld": 224,
-    "yesterday_same_time": 113,
-    "last_week_same_time": 131,
+    "yesterday_same_time": 116,
+    "last_week_same_time": 135,
     "last_week_total": 180,
-    "pace_time": "18:02"
+    "pace_time": "18:15"
   },
   "mtd_signed": {
     "by_intaker": {
@@ -950,24 +950,24 @@
       "david eduardo juarez": 27,
       "delvin antonio velasquez castro": 33,
       "jasmine cuarezma": 78,
-      "jesus ortega": 36,
+      "jesus ortega": 37,
       "jorge duvergel": 117,
       "juan jose ortega": 88,
-      "katiria bonilla": 136,
+      "katiria bonilla": 143,
       "lina murillo marin": 36,
-      "luis vivas": 63,
-      "manuel penaranda": 137,
+      "luis vivas": 64,
+      "manuel penaranda": 138,
       "maria jose miranda rodriguez": 64,
-      "naryeli silva": 52,
-      "orlando plasencia": 53,
+      "naryeli silva": 53,
+      "orlando plasencia": 55,
       "randy roca ramirez": 52,
       "reny roca": 53,
-      "rodriguez, nelson": 267,
+      "rodriguez, nelson": 268,
       "ronnie andres martinez chavarria": 79,
       "sebastian cubillos": 21,
       "valentina libreros alvarez": 37
     },
-    "total": 1540,
-    "avg": 73.3
+    "total": 1554,
+    "avg": 74.0
   }
 }
