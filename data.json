@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated": "2026-12-10T23:04:55.577561",
+  "updated": "2026-12-10T23:15:19.531466",
   "title": "Locked Down",
   "reps": [
     {
@@ -941,33 +941,33 @@
     "yesterday_same_time": 224,
     "last_week_same_time": 180,
     "last_week_total": 180,
-    "pace_time": "23:04"
+    "pace_time": "23:15"
   },
   "mtd_signed": {
     "by_intaker": {
       "cindy del carmen hern\u00e1ndez zapata": 82,
       "daniel stiven valles mu\u00f1oz": 34,
       "david eduardo juarez": 27,
-      "delvin antonio velasquez castro": 33,
+      "delvin antonio velasquez castro": 34,
       "jasmine cuarezma": 80,
       "jesus ortega": 37,
       "jorge duvergel": 125,
       "juan jose ortega": 90,
       "katiria bonilla": 153,
-      "lina murillo marin": 39,
+      "lina murillo marin": 40,
       "luis vivas": 65,
       "manuel penaranda": 144,
       "maria jose miranda rodriguez": 64,
       "naryeli silva": 54,
-      "orlando plasencia": 56,
+      "orlando plasencia": 58,
       "randy roca ramirez": 52,
       "reny roca": 54,
-      "rodriguez, nelson": 279,
+      "rodriguez, nelson": 281,
       "ronnie andres martinez chavarria": 83,
       "sebastian cubillos": 22,
       "valentina libreros alvarez": 39
     },
-    "total": 1612,
-    "avg": 76.8
+    "total": 1618,
+    "avg": 77.0
   }
 }
