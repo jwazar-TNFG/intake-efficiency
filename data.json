@@ -1,8 +1,44 @@
 {
   "date": "2026-12-13",
-  "updated": "2026-12-13T09:18:09.567973",
+  "updated": "2026-12-13T10:18:23.144052",
   "title": "Locked Down",
   "reps": [
+    {
+      "name": "Naryeli Silva",
+      "abbrev": "N. Silva",
+      "ld": 2,
+      "still_ld": 2,
+      "came_in": 0,
+      "dropped": 0,
+      "hours": 0,
+      "hours_worked": 0,
+      "rate": 0,
+      "rate_worked": 0,
+      "hourly": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "start_hour": null,
+      "end_hour": null,
+      "is_off": true,
+      "email": "nsilva@thenofaultgroup.com",
+      "mtd_signed": 0
+    },
     {
       "name": "Cindy Hernandez",
       "abbrev": "C. Hernandez",
@@ -47,7 +83,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 0.3,
+      "hours_worked": 1.3,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -119,7 +155,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 0.3,
+      "hours_worked": 1.3,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -508,42 +544,6 @@
       "mtd_signed": 0
     },
     {
-      "name": "Naryeli Silva",
-      "abbrev": "N. Silva",
-      "ld": 0,
-      "still_ld": 0,
-      "came_in": 0,
-      "dropped": 0,
-      "hours": 0,
-      "hours_worked": 0,
-      "rate": 0,
-      "rate_worked": 0,
-      "hourly": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "start_hour": null,
-      "end_hour": null,
-      "is_off": true,
-      "email": "nsilva@thenofaultgroup.com",
-      "mtd_signed": 0
-    },
-    {
       "name": "Nelson Rodriguez",
       "abbrev": "N. Rodriguez",
       "ld": 0,
@@ -659,7 +659,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 7.3,
+      "hours_worked": 8.3,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -870,8 +870,8 @@
   ],
   "shifts_configured": true,
   "department": {
-    "total_ld": 0,
-    "total_still_ld": 0,
+    "total_ld": 2,
+    "total_still_ld": 2,
     "total_came_in": 0,
     "total_dropped": 0,
     "hourly_came_in": [
@@ -913,15 +913,15 @@
       0
     ],
     "total_shift_hours": 63,
-    "total_hours_worked": 7.9,
+    "total_hours_worked": 10.9,
     "specialists_count": 24,
-    "specialists_with_ld": 0,
-    "rate_worked": 0.0,
-    "rate_shift": 0.0,
+    "specialists_with_ld": 1,
+    "rate_worked": 0.18,
+    "rate_shift": 0.03,
     "hourly_totals": [
       0,
       0,
-      0,
+      2,
       0,
       0,
       0,
@@ -938,10 +938,10 @@
       0
     ],
     "yesterday_ld": 112,
-    "yesterday_same_time": 4,
+    "yesterday_same_time": 8,
     "last_week_same_time": 2,
     "last_week_total": 90,
-    "pace_time": "09:18"
+    "pace_time": "10:18"
   },
   "mtd_signed": {
     "by_intaker": {
