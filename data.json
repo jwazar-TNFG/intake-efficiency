@@ -1,19 +1,19 @@
 {
   "date": "2026-12-17",
-  "updated": "2026-12-17T22:15:05.756309",
+  "updated": "2026-12-17T23:15:05.940078",
   "title": "Locked Down",
   "reps": [
     {
       "name": "Manny Penaranda",
       "abbrev": "M. Penaranda",
-      "ld": 23,
+      "ld": 24,
       "still_ld": 5,
-      "came_in": 16,
+      "came_in": 17,
       "dropped": 2,
       "hours": 10,
       "hours_worked": 10,
-      "rate": 2.3,
-      "rate_worked": 2.3,
+      "rate": 2.4,
+      "rate_worked": 2.4,
       "hourly": [
         0,
         0,
@@ -30,7 +30,7 @@
         4,
         3,
         1,
-        0,
+        1,
         0
       ],
       "start_hour": 8,
@@ -42,14 +42,14 @@
     {
       "name": "Orlando Plasencia",
       "abbrev": "O. Plasencia",
-      "ld": 18,
-      "still_ld": 7,
+      "ld": 20,
+      "still_ld": 9,
       "came_in": 11,
       "dropped": 0,
       "hours": 9,
       "hours_worked": 9,
-      "rate": 2.0,
-      "rate_worked": 2.0,
+      "rate": 2.22,
+      "rate_worked": 2.22,
       "hourly": [
         0,
         0,
@@ -66,7 +66,7 @@
         1,
         0,
         0,
-        0,
+        2,
         0
       ],
       "start_hour": 10,
@@ -145,6 +145,42 @@
       "end_hour": 18,
       "is_off": false,
       "email": "jduvergel@thenofaultgroup.com",
+      "mtd_signed": 0
+    },
+    {
+      "name": "Valentina Liberos",
+      "abbrev": "V. Liberos",
+      "ld": 13,
+      "still_ld": 4,
+      "came_in": 9,
+      "dropped": 0,
+      "hours": 9,
+      "hours_worked": 9,
+      "rate": 1.44,
+      "rate_worked": 1.44,
+      "hourly": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2,
+        1,
+        2,
+        0,
+        6,
+        0
+      ],
+      "start_hour": 14,
+      "end_hour": 23,
+      "is_off": false,
+      "email": "vlibreros@thenofaultgroup.com",
       "mtd_signed": 0
     },
     {
@@ -256,42 +292,6 @@
       "mtd_signed": 0
     },
     {
-      "name": "Valentina Liberos",
-      "abbrev": "V. Liberos",
-      "ld": 7,
-      "still_ld": 3,
-      "came_in": 4,
-      "dropped": 0,
-      "hours": 9,
-      "hours_worked": 8.2,
-      "rate": 0.78,
-      "rate_worked": 0.85,
-      "hourly": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        2,
-        1,
-        2,
-        0,
-        0,
-        0
-      ],
-      "start_hour": 14,
-      "end_hour": 23,
-      "is_off": false,
-      "email": "vlibreros@thenofaultgroup.com",
-      "mtd_signed": 0
-    },
-    {
       "name": "Maria Jose Miranda",
       "abbrev": "M. Miranda",
       "ld": 7,
@@ -335,9 +335,9 @@
       "came_in": 5,
       "dropped": 0,
       "hours": 15,
-      "hours_worked": 14.2,
+      "hours_worked": 15,
       "rate": 0.67,
-      "rate_worked": 0.7,
+      "rate_worked": 0.67,
       "hourly": [
         0,
         0,
@@ -371,9 +371,9 @@
       "came_in": 1,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 8.2,
+      "hours_worked": 9,
       "rate": 0.67,
-      "rate_worked": 0.73,
+      "rate_worked": 0.67,
       "hourly": [
         0,
         0,
@@ -443,9 +443,9 @@
       "came_in": 5,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 8.2,
+      "hours_worked": 9,
       "rate": 0.56,
-      "rate_worked": 0.61,
+      "rate_worked": 0.56,
       "hourly": [
         0,
         0,
@@ -803,7 +803,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 8.2,
+      "hours_worked": 9,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -839,7 +839,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 8.2,
+      "hours_worked": 9,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -906,9 +906,9 @@
   ],
   "shifts_configured": true,
   "department": {
-    "total_ld": 161,
-    "total_still_ld": 65,
-    "total_came_in": 93,
+    "total_ld": 170,
+    "total_still_ld": 68,
+    "total_came_in": 99,
     "total_dropped": 2,
     "hourly_came_in": [
       0,
@@ -926,7 +926,7 @@
       7,
       4,
       2,
-      0,
+      6,
       0
     ],
     "hourly_dropped": [
@@ -949,11 +949,11 @@
       0
     ],
     "total_shift_hours": 227,
-    "total_hours_worked": 222.2,
+    "total_hours_worked": 227,
     "specialists_count": 25,
     "specialists_with_ld": 17,
-    "rate_worked": 0.72,
-    "rate_shift": 0.71,
+    "rate_worked": 0.75,
+    "rate_shift": 0.75,
     "hourly_totals": [
       0,
       1,
@@ -970,20 +970,20 @@
       13,
       9,
       6,
-      0,
+      9,
       0
     ],
     "yesterday_ld": 236,
-    "yesterday_same_time": 233,
-    "last_week_same_time": 189,
+    "yesterday_same_time": 236,
+    "last_week_same_time": 191,
     "last_week_total": 191,
-    "pace_time": "22:15"
+    "pace_time": "23:15"
   },
   "mtd_signed": {
     "by_intaker": {
       "cindy del carmen hern\u00e1ndez zapata": 156,
       "daniel stiven valles mu\u00f1oz": 62,
-      "david eduardo juarez": 63,
+      "david eduardo juarez": 64,
       "delvin antonio velasquez castro": 43,
       "diez, carolina": 3,
       "jasmine cuarezma": 171,
@@ -993,7 +993,7 @@
       "katiria bonilla": 242,
       "lina murillo marin": 91,
       "luis vivas": 119,
-      "manuel penaranda": 227,
+      "manuel penaranda": 228,
       "maria jose miranda rodriguez": 101,
       "naryeli silva": 99,
       "orlando plasencia": 144,
@@ -1004,7 +1004,7 @@
       "sebastian cubillos": 46,
       "valentina libreros alvarez": 72
     },
-    "total": 2854,
-    "avg": 129.7
+    "total": 2856,
+    "avg": 129.8
   }
 }
