@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated": "2026-12-19T18:01:35.833059",
+  "updated": "2026-12-19T18:15:24.762958",
   "title": "Locked Down",
   "reps": [
     {
@@ -83,9 +83,9 @@
       "came_in": 5,
       "dropped": 0,
       "hours": 9.0,
-      "hours_worked": 4.0,
+      "hours_worked": 4.2,
       "rate": 1.0,
-      "rate_worked": 2.24,
+      "rate_worked": 2.12,
       "hourly": [
         0,
         0,
@@ -119,9 +119,9 @@
       "came_in": 2,
       "dropped": 0,
       "hours": 9.0,
-      "hours_worked": 4.0,
+      "hours_worked": 4.2,
       "rate": 0.89,
-      "rate_worked": 1.99,
+      "rate_worked": 1.88,
       "hourly": [
         0,
         0,
@@ -155,9 +155,9 @@
       "came_in": 1,
       "dropped": 0,
       "hours": 9.0,
-      "hours_worked": 6.0,
+      "hours_worked": 6.2,
       "rate": 0.89,
-      "rate_worked": 1.33,
+      "rate_worked": 1.28,
       "hourly": [
         0,
         0,
@@ -191,9 +191,9 @@
       "came_in": 5,
       "dropped": 0,
       "hours": 9.0,
-      "hours_worked": 4.0,
+      "hours_worked": 4.2,
       "rate": 0.78,
-      "rate_worked": 1.74,
+      "rate_worked": 1.65,
       "hourly": [
         0,
         0,
@@ -227,9 +227,9 @@
       "came_in": 2,
       "dropped": 0,
       "hours": 9.0,
-      "hours_worked": 4.0,
+      "hours_worked": 4.2,
       "rate": 0.67,
-      "rate_worked": 1.49,
+      "rate_worked": 1.41,
       "hourly": [
         0,
         0,
@@ -335,9 +335,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9.0,
-      "hours_worked": 4.0,
+      "hours_worked": 4.2,
       "rate": 0.11,
-      "rate_worked": 0.25,
+      "rate_worked": 0.24,
       "hourly": [
         0,
         0,
@@ -985,10 +985,10 @@
       0
     ],
     "total_shift_hours": 93.0,
-    "total_hours_worked": 65.0,
+    "total_hours_worked": 66.2,
     "specialists_count": 26,
     "specialists_with_ld": 13,
-    "rate_worked": 1.63,
+    "rate_worked": 1.6,
     "rate_shift": 1.14,
     "hourly_totals": [
       1,
@@ -1010,10 +1010,10 @@
       0
     ],
     "yesterday_ld": 206,
-    "yesterday_same_time": 147,
-    "last_week_same_time": 83,
+    "yesterday_same_time": 150,
+    "last_week_same_time": 85,
     "last_week_total": 114,
-    "pace_time": "18:01"
+    "pace_time": "18:15"
   },
   "mtd_signed": {
     "by_intaker": {
@@ -1023,24 +1023,24 @@
       "delvin antonio velasquez castro": 46,
       "diez, carolina": 3,
       "jasmine cuarezma": 188,
-      "jesus ortega": 51,
+      "jesus ortega": 52,
       "jorge duvergel": 256,
-      "juan jose ortega": 172,
+      "juan jose ortega": 173,
       "katiria bonilla": 263,
       "lina murillo marin": 100,
       "luis vivas": 125,
       "manuel penaranda": 249,
-      "maria jose miranda rodriguez": 111,
+      "maria jose miranda rodriguez": 112,
       "naryeli silva": 108,
       "orlando plasencia": 163,
-      "randy roca ramirez": 108,
-      "reny roca": 113,
+      "randy roca ramirez": 109,
+      "reny roca": 114,
       "rodriguez, nelson": 433,
       "ronnie andres martinez chavarria": 160,
       "sebastian cubillos": 46,
       "valentina libreros alvarez": 87
     },
-    "total": 3097,
-    "avg": 140.8
+    "total": 3102,
+    "avg": 141.0
   }
 }
