@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated": "2026-12-19T00:55:35.113814",
+  "updated": "2026-12-19T02:56:29.920658",
   "title": "Locked Down",
   "reps": [
     {
@@ -1013,7 +1013,7 @@
     "yesterday_same_time": 0,
     "last_week_same_time": 0,
     "last_week_total": 114,
-    "pace_time": "00:55"
+    "pace_time": "02:55"
   },
   "mtd_signed": {
     "by_intaker": {
@@ -1031,7 +1031,7 @@
       "luis vivas": 124,
       "manuel penaranda": 246,
       "maria jose miranda rodriguez": 110,
-      "naryeli silva": 107,
+      "naryeli silva": 108,
       "orlando plasencia": 159,
       "randy roca ramirez": 107,
       "reny roca": 108,
@@ -1040,7 +1040,7 @@
       "sebastian cubillos": 46,
       "valentina libreros alvarez": 86
     },
-    "total": 3060,
+    "total": 3061,
     "avg": 139.1
   }
 }
