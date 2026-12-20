@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated": "2026-12-20T02:04:02.338988",
+  "updated": "2026-12-20T04:04:22.245028",
   "title": "Locked Down",
   "reps": [
     {
@@ -731,7 +731,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 0.1,
+      "hours_worked": 2.1,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -985,7 +985,7 @@
       0
     ],
     "total_shift_hours": 63,
-    "total_hours_worked": 0.1,
+    "total_hours_worked": 2.1,
     "specialists_count": 26,
     "specialists_with_ld": 0,
     "rate_worked": 0.0,
@@ -1013,7 +1013,7 @@
     "yesterday_same_time": 0,
     "last_week_same_time": 0,
     "last_week_total": 90,
-    "pace_time": "02:03"
+    "pace_time": "04:04"
   },
   "mtd_signed": {
     "by_intaker": {
