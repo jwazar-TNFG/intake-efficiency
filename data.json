@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated": "2026-12-19T23:03:39.400895",
+  "updated": "2026-12-19T23:15:21.088052",
   "title": "Locked Down",
   "reps": [
     {
@@ -1010,10 +1010,10 @@
       0
     ],
     "yesterday_ld": 206,
-    "yesterday_same_time": 203,
+    "yesterday_same_time": 206,
     "last_week_same_time": 114,
     "last_week_total": 114,
-    "pace_time": "23:02"
+    "pace_time": "23:15"
   },
   "mtd_signed": {
     "by_intaker": {
