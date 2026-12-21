@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated": "2026-12-20T20:09:21.121464",
+  "updated": "2026-12-20T20:15:24.742925",
   "title": "Locked Down",
   "reps": [
     {
@@ -49,7 +49,7 @@
       "hours": 9,
       "hours_worked": 6.2,
       "rate": 0.89,
-      "rate_worked": 1.3,
+      "rate_worked": 1.28,
       "hourly": [
         0,
         0,
@@ -85,7 +85,7 @@
       "hours": 9,
       "hours_worked": 6.2,
       "rate": 0.78,
-      "rate_worked": 1.14,
+      "rate_worked": 1.12,
       "hourly": [
         0,
         0,
@@ -1010,10 +1010,10 @@
       0
     ],
     "yesterday_ld": 158,
-    "yesterday_same_time": 130,
-    "last_week_same_time": 78,
+    "yesterday_same_time": 134,
+    "last_week_same_time": 80,
     "last_week_total": 90,
-    "pace_time": "20:08"
+    "pace_time": "20:15"
   },
   "mtd_signed": {
     "by_intaker": {
@@ -1024,23 +1024,23 @@
       "diez, carolina": 3,
       "jasmine cuarezma": 193,
       "jesus ortega": 53,
-      "jorge duvergel": 290,
+      "jorge duvergel": 292,
       "juan jose ortega": 178,
       "katiria bonilla": 263,
       "lina murillo marin": 102,
       "luis vivas": 126,
       "manuel penaranda": 252,
-      "maria jose miranda rodriguez": 128,
+      "maria jose miranda rodriguez": 129,
       "naryeli silva": 108,
       "orlando plasencia": 167,
-      "randy roca ramirez": 119,
+      "randy roca ramirez": 120,
       "reny roca": 122,
       "rodriguez, nelson": 433,
       "ronnie andres martinez chavarria": 165,
       "sebastian cubillos": 53,
       "valentina libreros alvarez": 101
     },
-    "total": 3234,
-    "avg": 147.0
+    "total": 3238,
+    "avg": 147.2
   }
 }
