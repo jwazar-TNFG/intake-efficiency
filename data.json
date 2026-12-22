@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated": "2026-12-21T20:15:09.937856",
+  "updated": "2026-12-21T20:16:23.961162",
   "title": "Locked Down",
   "reps": [
     {
@@ -227,9 +227,9 @@
       "came_in": 6,
       "dropped": 0,
       "hours": 9.0,
-      "hours_worked": 6.2,
+      "hours_worked": 6.3,
       "rate": 1.33,
-      "rate_worked": 1.92,
+      "rate_worked": 1.91,
       "hourly": [
         0,
         0,
@@ -335,7 +335,7 @@
       "came_in": 5,
       "dropped": 0,
       "hours": 9.0,
-      "hours_worked": 8.2,
+      "hours_worked": 8.3,
       "rate": 1.0,
       "rate_worked": 1.09,
       "hourly": [
@@ -371,7 +371,7 @@
       "came_in": 2,
       "dropped": 0,
       "hours": 9.0,
-      "hours_worked": 6.2,
+      "hours_worked": 6.3,
       "rate": 0.89,
       "rate_worked": 1.28,
       "hourly": [
@@ -443,7 +443,7 @@
       "came_in": 5,
       "dropped": 0,
       "hours": 9.0,
-      "hours_worked": 8.2,
+      "hours_worked": 8.3,
       "rate": 0.67,
       "rate_worked": 0.73,
       "hourly": [
@@ -515,7 +515,7 @@
       "came_in": 4,
       "dropped": 0,
       "hours": 9.0,
-      "hours_worked": 6.2,
+      "hours_worked": 6.3,
       "rate": 0.56,
       "rate_worked": 0.8,
       "hourly": [
@@ -587,7 +587,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 4.0,
-      "hours_worked": 2.2,
+      "hours_worked": 2.3,
       "rate": 0.25,
       "rate_worked": 0.44,
       "hourly": [
@@ -623,7 +623,7 @@
       "came_in": 1,
       "dropped": 0,
       "hours": 9.0,
-      "hours_worked": 6.2,
+      "hours_worked": 6.3,
       "rate": 0.22,
       "rate_worked": 0.32,
       "hourly": [
@@ -985,7 +985,7 @@
       0
     ],
     "total_shift_hours": 179.0,
-    "total_hours_worked": 164.4,
+    "total_hours_worked": 165.1,
     "specialists_count": 26,
     "specialists_with_ld": 19,
     "rate_worked": 1.17,
