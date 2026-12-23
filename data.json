@@ -1,8 +1,44 @@
 {
   "date": "2026-12-23",
-  "updated": "2026-12-23T08:15:10.344619",
+  "updated": "2026-12-23T10:15:04.368307",
   "title": "Locked Down",
   "reps": [
+    {
+      "name": "Manny Penaranda",
+      "abbrev": "M. Penaranda",
+      "ld": 1,
+      "still_ld": 1,
+      "came_in": 0,
+      "dropped": 0,
+      "hours": 10.0,
+      "hours_worked": 2.2,
+      "rate": 0.1,
+      "rate_worked": 0.44,
+      "hourly": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "start_hour": 8,
+      "end_hour": 18,
+      "is_off": false,
+      "email": "mpenaranda@thenofaultgroup.com",
+      "mtd_signed": 0
+    },
     {
       "name": "Cindy Hernandez",
       "abbrev": "C. Hernandez",
@@ -83,9 +119,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9.0,
-      "hours_worked": 0,
+      "hours_worked": 1.2,
       "rate": 0.0,
-      "rate_worked": 0,
+      "rate_worked": 0.0,
       "hourly": [
         0,
         0,
@@ -191,7 +227,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 10.0,
-      "hours_worked": 0.2,
+      "hours_worked": 2.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -299,7 +335,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 10.0,
-      "hours_worked": 0.2,
+      "hours_worked": 2.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -334,7 +370,7 @@
       "still_ld": 0,
       "came_in": 0,
       "dropped": 0,
-      "hours": 9.0,
+      "hours": 10.0,
       "hours_worked": 0,
       "rate": 0.0,
       "rate_worked": 0,
@@ -357,7 +393,7 @@
         0,
         0
       ],
-      "start_hour": 14,
+      "start_hour": 13,
       "end_hour": 23,
       "is_off": false,
       "email": "jjortega@thenofaultgroup.com",
@@ -407,7 +443,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9.0,
-      "hours_worked": 0.2,
+      "hours_worked": 2.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -443,7 +479,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 10.0,
-      "hours_worked": 0.2,
+      "hours_worked": 2.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -469,42 +505,6 @@
       "end_hour": 18,
       "is_off": false,
       "email": "lvivas@thenofaultgroup.com",
-      "mtd_signed": 0
-    },
-    {
-      "name": "Manny Penaranda",
-      "abbrev": "M. Penaranda",
-      "ld": 0,
-      "still_ld": 0,
-      "came_in": 0,
-      "dropped": 0,
-      "hours": 10.0,
-      "hours_worked": 0.2,
-      "rate": 0.0,
-      "rate_worked": 0.0,
-      "hourly": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "start_hour": 8,
-      "end_hour": 18,
-      "is_off": false,
-      "email": "mpenaranda@thenofaultgroup.com",
       "mtd_signed": 0
     },
     {
@@ -551,7 +551,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 10.0,
-      "hours_worked": 0.2,
+      "hours_worked": 2.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -623,9 +623,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 8.0,
-      "hours_worked": 0,
+      "hours_worked": 1.2,
       "rate": 0.0,
-      "rate_worked": 0,
+      "rate_worked": 0.0,
       "hourly": [
         0,
         0,
@@ -659,9 +659,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9.0,
-      "hours_worked": 0,
+      "hours_worked": 0.2,
       "rate": 0.0,
-      "rate_worked": 0,
+      "rate_worked": 0.0,
       "hourly": [
         0,
         0,
@@ -753,8 +753,8 @@
         0,
         0
       ],
-      "start_hour": 8,
-      "end_hour": 17,
+      "start_hour": 10,
+      "end_hour": 19,
       "is_off": false,
       "email": "rroca@thenofaultgroup.com",
       "mtd_signed": 0
@@ -767,9 +767,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9.0,
-      "hours_worked": 0,
+      "hours_worked": 0.2,
       "rate": 0.0,
-      "rate_worked": 0,
+      "rate_worked": 0.0,
       "hourly": [
         0,
         0,
@@ -789,8 +789,8 @@
         0,
         0
       ],
-      "start_hour": 14,
-      "end_hour": 23,
+      "start_hour": 10,
+      "end_hour": 19,
       "is_off": false,
       "email": "rroca@thenofaultgroup.com",
       "mtd_signed": 0
@@ -803,9 +803,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9.0,
-      "hours_worked": 0,
+      "hours_worked": 1.2,
       "rate": 0.0,
-      "rate_worked": 0,
+      "rate_worked": 0.0,
       "hourly": [
         0,
         0,
@@ -942,8 +942,8 @@
   ],
   "shifts_configured": true,
   "department": {
-    "total_ld": 0,
-    "total_still_ld": 0,
+    "total_ld": 1,
+    "total_still_ld": 1,
     "total_came_in": 0,
     "total_dropped": 0,
     "hourly_came_in": [
@@ -984,16 +984,16 @@
       0,
       0
     ],
-    "total_shift_hours": 161.0,
-    "total_hours_worked": 1.4,
+    "total_shift_hours": 162.0,
+    "total_hours_worked": 17.4,
     "specialists_count": 26,
-    "specialists_with_ld": 0,
-    "rate_worked": 0.0,
-    "rate_shift": 0.0,
+    "specialists_with_ld": 1,
+    "rate_worked": 0.06,
+    "rate_shift": 0.01,
     "hourly_totals": [
       0,
       0,
-      0,
+      1,
       0,
       0,
       0,
@@ -1010,10 +1010,10 @@
       0
     ],
     "yesterday_ld": 198,
-    "yesterday_same_time": 0,
-    "last_week_same_time": 4,
+    "yesterday_same_time": 9,
+    "last_week_same_time": 27,
     "last_week_total": 236,
-    "pace_time": "08:15"
+    "pace_time": "10:15"
   },
   "mtd_signed": {
     "by_intaker": {
@@ -1024,7 +1024,7 @@
       "diez, carolina": 3,
       "edgar garcia": 1,
       "gerson hernandez": 1,
-      "jasmine cuarezma": 221,
+      "jasmine cuarezma": 223,
       "jesus ortega": 65,
       "jorge duvergel": 317,
       "juan jose ortega": 211,
@@ -1034,7 +1034,7 @@
       "manuel penaranda": 294,
       "maria jose miranda rodriguez": 154,
       "naryeli silva": 125,
-      "orlando plasencia": 198,
+      "orlando plasencia": 199,
       "randy roca ramirez": 146,
       "reny roca": 141,
       "rodriguez, nelson": 436,
@@ -1042,7 +1042,7 @@
       "sebastian cubillos": 70,
       "valentina libreros alvarez": 117
     },
-    "total": 3669,
-    "avg": 152.9
+    "total": 3672,
+    "avg": 153.0
   }
 }
