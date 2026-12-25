@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated": "2026-12-24T20:15:09.928235",
+  "updated": "2026-12-24T22:15:05.910761",
   "title": "Locked Down",
   "reps": [
     {
@@ -115,8 +115,8 @@
       "name": "Jasmine Cuarezma",
       "abbrev": "J. Cuarezma",
       "ld": 7,
-      "still_ld": 6,
-      "came_in": 1,
+      "still_ld": 3,
+      "came_in": 4,
       "dropped": 0,
       "hours": 5.5,
       "hours_worked": 5.5,
@@ -151,8 +151,8 @@
       "name": "Valentina Liberos",
       "abbrev": "V. Liberos",
       "ld": 7,
-      "still_ld": 4,
-      "came_in": 3,
+      "still_ld": 3,
+      "came_in": 4,
       "dropped": 0,
       "hours": 5.5,
       "hours_worked": 5.5,
@@ -943,8 +943,8 @@
   "shifts_configured": true,
   "department": {
     "total_ld": 60,
-    "total_still_ld": 46,
-    "total_came_in": 14,
+    "total_still_ld": 42,
+    "total_came_in": 18,
     "total_dropped": 0,
     "hourly_came_in": [
       0,
@@ -953,12 +953,12 @@
       0,
       0,
       7,
-      2,
+      4,
       1,
-      2,
+      3,
       0,
       1,
-      0,
+      1,
       0,
       0,
       0,
@@ -1010,10 +1010,10 @@
       0
     ],
     "yesterday_ld": 157,
-    "yesterday_same_time": 136,
-    "last_week_same_time": 149,
+    "yesterday_same_time": 157,
+    "last_week_same_time": 163,
     "last_week_total": 172,
-    "pace_time": "20:15"
+    "pace_time": "22:15"
   },
   "mtd_signed": {
     "by_intaker": {
@@ -1024,7 +1024,7 @@
       "diez, carolina": 3,
       "edgar garcia": 2,
       "gerson hernandez": 5,
-      "jasmine cuarezma": 229,
+      "jasmine cuarezma": 232,
       "jeniston juarez": 1,
       "jesus ortega": 71,
       "jorge duvergel": 333,
@@ -1041,9 +1041,9 @@
       "rodriguez, nelson": 436,
       "ronnie andres martinez chavarria": 205,
       "sebastian cubillos": 81,
-      "valentina libreros alvarez": 122
+      "valentina libreros alvarez": 123
     },
-    "total": 3881,
-    "avg": 155.2
+    "total": 3885,
+    "avg": 155.4
   }
 }
