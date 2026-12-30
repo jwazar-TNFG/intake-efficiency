@@ -1,8 +1,44 @@
 {
   "date": "2026-12-30",
-  "updated": "2026-12-30T08:15:03.141264",
+  "updated": "2026-12-30T10:15:02.169967",
   "title": "Locked Down",
   "reps": [
+    {
+      "name": "David Juarez",
+      "abbrev": "D. Juarez",
+      "ld": 1,
+      "still_ld": 1,
+      "came_in": 0,
+      "dropped": 0,
+      "hours": 9,
+      "hours_worked": 1.2,
+      "rate": 0.11,
+      "rate_worked": 0.8,
+      "hourly": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "start_hour": 9,
+      "end_hour": 18,
+      "is_off": false,
+      "email": "djuarez@thenofaultgroup.com",
+      "mtd_signed": 0
+    },
     {
       "name": "Cindy Hernandez",
       "abbrev": "C. Hernandez",
@@ -76,42 +112,6 @@
       "mtd_signed": 0
     },
     {
-      "name": "David Juarez",
-      "abbrev": "D. Juarez",
-      "ld": 0,
-      "still_ld": 0,
-      "came_in": 0,
-      "dropped": 0,
-      "hours": 9,
-      "hours_worked": 0,
-      "rate": 0.0,
-      "rate_worked": 0,
-      "hourly": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "start_hour": 9,
-      "end_hour": 18,
-      "is_off": false,
-      "email": "djuarez@thenofaultgroup.com",
-      "mtd_signed": 0
-    },
-    {
       "name": "Delvin Castro",
       "abbrev": "D. Castro",
       "ld": 0,
@@ -155,9 +155,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 8,
-      "hours_worked": 0,
+      "hours_worked": 1.2,
       "rate": 0.0,
-      "rate_worked": 0,
+      "rate_worked": 0.0,
       "hourly": [
         0,
         0,
@@ -191,7 +191,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 10,
-      "hours_worked": 0.2,
+      "hours_worked": 2.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -227,9 +227,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 8,
-      "hours_worked": 0,
+      "hours_worked": 1.2,
       "rate": 0.0,
-      "rate_worked": 0,
+      "rate_worked": 0.0,
       "hourly": [
         0,
         0,
@@ -299,7 +299,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 10,
-      "hours_worked": 0.2,
+      "hours_worked": 2.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -371,9 +371,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 8,
-      "hours_worked": 0,
+      "hours_worked": 1.2,
       "rate": 0.0,
-      "rate_worked": 0,
+      "rate_worked": 0.0,
       "hourly": [
         0,
         0,
@@ -407,7 +407,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 0.2,
+      "hours_worked": 2.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -443,7 +443,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 10,
-      "hours_worked": 0.2,
+      "hours_worked": 2.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -479,7 +479,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 10,
-      "hours_worked": 0.2,
+      "hours_worked": 2.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -515,7 +515,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 10,
-      "hours_worked": 0.2,
+      "hours_worked": 2.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -551,7 +551,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 10,
-      "hours_worked": 0.2,
+      "hours_worked": 2.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -587,7 +587,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 15,
-      "hours_worked": 0.2,
+      "hours_worked": 2.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -623,9 +623,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 8,
-      "hours_worked": 0,
+      "hours_worked": 1.2,
       "rate": 0.0,
-      "rate_worked": 0,
+      "rate_worked": 0.0,
       "hourly": [
         0,
         0,
@@ -659,9 +659,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 0,
+      "hours_worked": 0.2,
       "rate": 0.0,
-      "rate_worked": 0,
+      "rate_worked": 0.0,
       "hourly": [
         0,
         0,
@@ -695,9 +695,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 8,
-      "hours_worked": 0,
+      "hours_worked": 1.2,
       "rate": 0.0,
-      "rate_worked": 0,
+      "rate_worked": 0.0,
       "hourly": [
         0,
         0,
@@ -731,7 +731,7 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 0.2,
+      "hours_worked": 2.2,
       "rate": 0.0,
       "rate_worked": 0.0,
       "hourly": [
@@ -803,9 +803,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 9,
-      "hours_worked": 0,
+      "hours_worked": 1.2,
       "rate": 0.0,
-      "rate_worked": 0,
+      "rate_worked": 0.0,
       "hourly": [
         0,
         0,
@@ -911,9 +911,9 @@
       "came_in": 0,
       "dropped": 0,
       "hours": 8,
-      "hours_worked": 0,
+      "hours_worked": 1.2,
       "rate": 0.0,
-      "rate_worked": 0,
+      "rate_worked": 0.0,
       "hourly": [
         0,
         0,
@@ -942,8 +942,8 @@
   ],
   "shifts_configured": true,
   "department": {
-    "total_ld": 0,
-    "total_still_ld": 0,
+    "total_ld": 1,
+    "total_still_ld": 1,
     "total_came_in": 0,
     "total_dropped": 0,
     "hourly_came_in": [
@@ -985,15 +985,15 @@
       0
     ],
     "total_shift_hours": 235,
-    "total_hours_worked": 1.8,
+    "total_hours_worked": 29.6,
     "specialists_count": 26,
-    "specialists_with_ld": 0,
-    "rate_worked": 0.0,
+    "specialists_with_ld": 1,
+    "rate_worked": 0.03,
     "rate_shift": 0.0,
     "hourly_totals": [
       0,
       0,
-      0,
+      1,
       0,
       0,
       0,
@@ -1010,10 +1010,10 @@
       0
     ],
     "yesterday_ld": 174,
-    "yesterday_same_time": 0,
-    "last_week_same_time": 0,
+    "yesterday_same_time": 7,
+    "last_week_same_time": 4,
     "last_week_total": 156,
-    "pace_time": "08:15"
+    "pace_time": "10:15"
   },
   "mtd_signed": {
     "by_intaker": {
@@ -1027,9 +1027,9 @@
       "jasmine cuarezma": 258,
       "jeniston juarez": 3,
       "jesus ortega": 102,
-      "jorge duvergel": 369,
+      "jorge duvergel": 370,
       "juan jose ortega": 275,
-      "katiria bonilla": 339,
+      "katiria bonilla": 340,
       "leonardo bchara": 7,
       "lina murillo marin": 133,
       "luis vivas": 162,
@@ -1045,7 +1045,7 @@
       "sebastian cubillos": 93,
       "valentina libreros alvarez": 157
     },
-    "total": 4584,
-    "avg": 169.8
+    "total": 4586,
+    "avg": 169.9
   }
 }
